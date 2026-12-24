@@ -555,21 +555,104 @@ body { background: #0a0713;
   box-shadow: -8px 0 30px rgba(190, 24, 110, .18),
               8px 8px 30px rgba(24, 140, 220, .18);
 }
+.projects {
+    width: 100%;
+    padding: 80px 20px;
+}
+
+#projects {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+#projects h3 {
+    color: #e85a8b;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 28px;
+}
+
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    width: 100%;
+}
+
+.project-box {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    min-height: 360px;
+    padding: 40px 28px;
+    border-radius: 16px;
+    background: linear-gradient(#130e1c, #130e1c) padding-box,
+                linear-gradient(135deg, #e84c88, #4d79ff) border-box;
+    border: 1.5px solid transparent;
+    box-shadow: -4px -4px 24px rgba(232, 76, 136, 0.12),
+                 4px 4px 24px rgba(77, 121, 255, 0.12);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.project-box:hover {
+    transform: translateY(-4px);
+    box-shadow: -6px -6px 28px rgba(232, 76, 136, 0.22),
+                 6px 6px 28px rgba(77, 121, 255, 0.22);
+}
 
 .project-box h1 {
-  color: #fff;
-  font-size: 50px;
-  line-height: 1.2;
-  max-width: 220px;   /* makes "Soon..." wrap to line 2 */
-  margin: 0 auto 32px;
+    color: #ffffff;
+    font-size: 44px;
+    font-weight: 700;
+    line-height: 1.15;
+    max-width: 240px;
+    margin: 0 auto 24px;
 }
 
 .project-box p {
-  color: #a5a2b0;
-  font-size: 16px;
-  line-height: 1.6;
-  max-width: 420px;
-  margin: 0 auto;
+    color: #a5a2b0;
+    font-size: 14px;
+    line-height: 1.6;
+    max-width: 310px;
+    margin: 0 auto;
+}
+
+.project-btn {
+    display: inline-block;
+    margin-top: 24px;
+    padding: 10px 24px;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    border-radius: 999px;
+    background: linear-gradient(#161024, #161024) padding-box,
+                linear-gradient(135deg, #e84c88, #4d79ff) border-box;
+    border: 1.5px solid transparent;
+    box-shadow: 0 0 14px rgba(232, 76, 136, 0.35);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.project-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 20px rgba(77, 121, 255, 0.6);
+}
+
+@media (max-width: 960px) {
+    .project-container {
+        grid-template-columns: 1fr;
+        max-width: 450px;
+        margin: 0 auto;
+    }
+
+    .project-box {
+        min-height: 300px;
+    }
 }
 footer .contact {
   width: 100%;
